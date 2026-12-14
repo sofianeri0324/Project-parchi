@@ -1,0 +1,371 @@
+/* formattazione pagina */
+
+body {
+    margin: 0;
+    font-family: 'Lato';
+    background-color: #F4F1EA;
+}
+
+header {
+    height: 80px;
+    background-color: #eceddd32;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+ul {
+
+    text-decoration: none;
+
+}
+
+nav a {
+    color: #8A4B0F;
+}
+
+nav {
+    font-weight: 600;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+figure {
+    margin: 0;
+}
+
+footer {
+    margin-top: 128px;
+    height: 50px;
+    background-color: #8A4B0F;
+    color: white;
+    font-size: small;
+}
+
+
+
+
+
+
+
+
+/* classi header */
+
+.header-svg {
+    width: 128px;
+}
+
+.flex-container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flex-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    list-style: none;
+}
+
+.marchio-header {
+    display: flex;
+    align-items: center;
+}
+
+.marchio-header span {
+    color: #8A4B0F;
+    font-weight: 600;
+}
+
+.page-title-name {
+    font-weight: 800;
+    color: #F3CA4F;
+}
+
+header nav {
+    margin-right: 32px;
+}
+
+nav a:hover {
+    color: black;
+}
+
+/* classi hero section */
+
+.hero-container {
+    width: 80%;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    min-height: 600px;
+}
+
+.hero-container h1 {
+    margin: 0;
+    font-size: 4rem;
+    padding-right: 128px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.hero-section {
+    background-image: url(../imgs/immagini-etna/hero.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+
+}
+
+.hero-title {
+    font-size: 64px;
+    color: #f3ca4f;
+}
+
+.hero-description {
+    font-size: 1.3rem;
+    color: #d1d2c0;
+}
+
+.hero-link {
+    font-size: 0.9rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    color: #d1d2c0;
+}
+
+.hero-link:hover {
+    color: white;
+}
+
+
+/* classi page title */
+
+.page-title-content {
+    background-color: #8A4B0F;
+}
+
+.page-title-container {
+    padding: 128px 512px 128px 128px;
+    font-size: 2rem;
+    color: #F3CA4F;
+    text-align: justify;
+}
+
+
+
+/* classi image 3 section */
+
+.image-container-flex {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 128px 0;
+    gap: 32px;
+}
+
+.image-container-flex img {
+    width: 40%;
+    height: 400px;
+    object-fit: cover;
+}
+
+
+/* classi description */
+
+.description {
+    background-color: #8A4B0F;
+}
+
+.description-container {
+    width: 30%;
+    margin-left: 128px;
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+
+.description-container p {
+    color: #d1d2c0;
+    font-size: 1.3rem;
+    margin-top: 32px;
+}
+
+
+
+.content-2-title h3 {
+    font-size: 1.5rem;
+    color: #F3CA4F;
+}
+
+
+/* classi image section 2 */
+
+.image-container {
+    margin: 128px 0px 128px 128px;
+}
+
+
+
+
+
+/* classi per footer */
+
+.footer-flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.footer-copyright {
+    margin-left: 16px;
+}
+
+.footer-links {
+    margin-right: 16px;
+    display: flex;
+    gap: 32px;
+}
+
+.footer-links span:hover {
+    color: #4A4E4D;
+}
+
+
+
+@media (max-width: 768px) {
+
+
+
+    .hero-container {
+        width: auto;
+        margin: 0 64px;
+    }
+
+    .hero-container h1 {
+        padding-right: 0;
+        font-size: 64px;
+    }
+
+
+
+    .page-title-container {
+        padding: 64px;
+        font-size: 28px;
+        text-align: left;
+        line-height: 1.3;
+    }
+
+
+    .image-container {
+        margin: 64px;
+    }
+
+    .image-container img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    .description-container {
+        width: auto;
+        margin: 0 64px;
+        padding: 64px 0;
+    }
+
+    .description-container p {
+        font-size: 18px;
+        line-height: 1.3;
+        margin-top: 32px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+
+
+    .hero-container {
+        width: auto;
+        margin: 0 32px;
+        min-height: 512px;
+    }
+
+    .hero-container h1 {
+        font-size: 32px;
+        padding: 0;
+        line-height: 1.1;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+
+
+    .page-title-container {
+        padding: 32px;
+        font-size: 20px;
+        line-height: 1.3;
+        text-align: left;
+    }
+
+
+    .image-container {
+        margin: 64px 32px;
+    }
+
+    .image-container img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+
+
+    .description-container {
+        width: auto;
+        margin: 0 32px;
+        padding: 32px 0;
+    }
+
+    .description-container p {
+        font-size: 16px;
+        line-height: 1.3;
+        margin-top: 16px;
+    }
+
+
+
+    .content-2-title h3 {
+        font-size: 24px;
+        line-height: 1.2;
+    }
+
+
+
+    footer {
+        margin-top: 64px;
+    }
+
+}

@@ -1,0 +1,279 @@
+/* formattazione pagina */
+
+body {
+    margin: 0;
+    font-family: 'Lato';
+    background-color: #F4F1EA;
+}
+
+header {
+    height: 80px;
+    background-color: #eceddd32;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+ul {
+    list-style-type: none;
+    text-decoration: none;
+
+}
+
+nav a {
+    color: #8A4B0F;
+}
+
+nav {
+    font-weight: 600;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+figure {
+    margin: 0;
+}
+
+footer {
+    margin-top: 128px;
+    height: 50px;
+    background-color: #8A4B0F;
+    color: white;
+    font-size: small;
+}
+
+
+
+/* classi header */
+
+.header-svg {
+    width: 128px;
+}
+
+.flex-container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flex-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.marchio-header {
+    display: flex;
+    align-items: center;
+}
+
+.marchio-header span {
+    color: #8A4B0F;
+    font-weight: 600;
+}
+
+header nav {
+    margin-right: 32px;
+}
+
+nav a:hover {
+    color: black;
+}
+
+.active-link:active {
+    color: black;
+}
+
+
+/* classi hero section */
+
+.hero-container {
+    width: 80%;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    min-height: 600px;
+}
+
+.hero-container h1 {
+    margin: 0;
+    font-size: 4rem;
+    padding-right: 128px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.hero-section {
+    background-image: url(/imgs/etna.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+
+}
+
+.hero-title {
+    font-size: 64px;
+    color: #f3ca4f;
+}
+
+.hero-description {
+    font-size: 1.3rem;
+    color: #d1d2c0;
+}
+
+.hero-link {
+    font-size: 0.9rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    color: #d1d2c0;
+}
+
+.hero-link:hover {
+    color: white;
+}
+
+
+
+
+/* classi content section */
+
+.content-container {
+    width: 80%;
+    margin-right: auto;
+    padding-left: 64px;
+}
+
+.content-container h2 {
+    color: #8A4B0F;
+}
+
+.content-container p {
+    text-wrap: pretty;
+    text-align: justify;
+    padding-right: 256px;
+    margin: 32px 0 0 0;
+    color: #4A4E4D;
+}
+
+.content-section {
+    margin-top: 128px;
+}
+
+.content-images {
+    margin: 128px 16px 0 16px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.overlay-container {
+    position: relative;
+}
+
+
+.overlay-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+
+.overlay-container:hover .overlay-text {
+    opacity: 1;
+}
+
+.overlay-container img {
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+/* classi per footer */
+
+.footer-flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.footer-copyright {
+    margin-left: 16px;
+}
+
+.footer-links {
+    margin-right: 16px;
+    display: flex;
+    gap: 32px;
+}
+
+.footer-links span:hover {
+    color: #4A4E4D;
+}
+
+@media (max-width: 768px) {
+    .content-images {
+        grid-template-columns: repeat(2, 1fr);
+        margin-left: 32px;
+    }
+
+    .hero-container h1 {
+        font-size: 3.5rem;
+    }
+
+
+}
+
+@media (max-width: 546px) {
+    .content-images {
+        grid-template-columns: 1fr;
+        margin-left: 128px;
+    }
+
+    .content-container h2 {
+        text-align: center;
+    }
+
+    .content-container p {
+        margin: 16px 0 0 0;
+        padding-right: 0;
+    }
+
+    .hero-container h1 {
+        padding-right: 0;
+        font-size: 3rem;
+    }
+
+
+}

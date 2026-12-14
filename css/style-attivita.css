@@ -1,0 +1,583 @@
+/* formattazione pagina */
+
+body {
+    margin: 0;
+    font-family: 'Lato';
+    background-color: #F4F1EA;
+}
+
+header {
+    height: 80px;
+    background-color: #eceddd32;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+ul {
+
+    text-decoration: none;
+
+}
+
+nav a {
+    color: #8A4B0F;
+}
+
+nav {
+    font-weight: 600;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+
+
+footer {
+    margin-top: 128px;
+    height: 50px;
+    background-color: #8A4B0F;
+    color: white;
+    font-size: small;
+}
+
+
+
+
+
+
+
+
+/* classi header */
+
+.header-svg {
+    width: 128px;
+}
+
+.flex-container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flex-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    list-style: none;
+}
+
+.marchio-header {
+    display: flex;
+    align-items: center;
+}
+
+.marchio-header span {
+    color: #8A4B0F;
+    font-weight: 600;
+}
+
+.page-title-name {
+    font-weight: 800;
+    color: #F3CA4F;
+}
+
+header nav {
+    margin-right: 32px;
+}
+
+nav a:hover {
+    color: black;
+}
+
+
+/* classi hero */
+
+.hero-section {
+    min-height: 60vh;
+    background-color: #8A4B0F;
+}
+
+.hero-container {
+    width: 70%;
+    margin-right: auto;
+    margin-left: 128px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-title {
+    font-size: 3rem;
+    padding-right: 256px;
+    font-weight: 800;
+    line-height: 1;
+    color: #F3CA4F;
+    margin-top: 128px;
+    margin-bottom: 16px;
+}
+
+
+/* classi image 1 section */
+
+
+.image-container {
+    width: 60%;
+    margin: 128px 128px
+}
+
+
+
+/* classi content 1 section */
+
+.content-1-section {
+    background-color: #8A4B0F;
+}
+
+.content-1-container {
+    width: 30%;
+    margin-left: 128px;
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+
+.content-1-container p {
+    color: #d1d2c0;
+    font-size: 1.3rem;
+}
+
+
+
+
+/* classi image 2 section */
+
+
+.image-2-section .image-container img {
+    width: 100%;
+}
+
+
+
+
+/* classi content 2 section  */
+
+.content-2-section {
+    background-color: #8A4B0F;
+    padding-bottom: 64px;
+}
+
+.content-2-title {
+    width: 40%;
+    padding-top: 64px;
+    text-wrap: pretty;
+}
+
+.content-2-title h3 {
+    margin: 0 0 0 128px;
+    font-size: 1.8rem;
+    color: #F3CA4F;
+}
+
+.content-2-text h4 {
+    margin-left: 128px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+    color: #d1d2c0;
+}
+
+.content-2-text ul {
+    margin-left: 128px;
+    padding: 0;
+    width: 30%;
+    margin-bottom: 0;
+}
+
+.content-2-text ul li {
+    margin-bottom: 16px;
+    color: #d1d2c0;
+}
+
+.content-2-text ul li:last-child {
+    margin-bottom: 0px;
+}
+
+.content-2-text ul li::marker {
+    color: #F3CA4F;
+}
+
+#visit-list {
+    margin-top: 32px;
+}
+
+
+
+/* classi image 3 section */
+
+.image-container-flex {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 128px 0;
+    gap: 32px;
+}
+
+
+/* classi content 3 section  */
+
+.content-3-section {
+    background-color: #8A4B0F;
+    padding-bottom: 64px;
+}
+
+
+/* classi content 4 section */
+
+.content-4-section {
+    background-color: #8A4B0F;
+    padding-bottom: 64px;
+}
+
+#bird-list {
+    margin-top: 32px;
+}
+
+/* classi content 5 section */
+
+.content-5-section {
+    background-color: #8A4B0F;
+    padding-bottom: 64px;
+}
+
+#history-list {
+    margin-top: 32px;
+}
+
+
+/* classi per footer */
+
+.footer-flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.footer-copyright {
+    margin-left: 16px;
+}
+
+.footer-links {
+    margin-right: 16px;
+    display: flex;
+    gap: 32px;
+}
+
+.footer-links span:hover {
+    color: #4A4E4D;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .flex-container-header {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 16px;
+    }
+
+    .marchio-header {
+        flex-shrink: 0;
+    }
+
+    .marchio-header svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    .page-title {
+        flex: 1;
+        text-align: center;
+    }
+
+    .page-title-name {
+        font-size: 16px;
+    }
+
+    header nav {
+        margin-right: 0;
+        flex-shrink: 0;
+    }
+
+    .flex-list {
+        gap: 16px;
+        padding: 0;
+        font-size: 14px;
+    }
+
+
+
+
+    .hero-container {
+        width: auto;
+        margin: 0 64px;
+    }
+
+    .hero-title {
+        font-size: 40px;
+        padding-right: 0;
+        margin-top: 64px;
+    }
+
+
+
+    .image-container {
+        width: auto;
+        margin: 64px;
+    }
+
+    .image-container-flex {
+        margin: 64px 32px;
+        gap: 16px;
+    }
+
+    .image-container-flex img {
+        width: calc(50% - 8px);
+        object-fit: cover;
+    }
+
+
+
+
+    .content-1-container {
+        width: auto;
+        margin: 0 64px;
+        padding: 64px 0;
+    }
+
+    .content-2-title {
+        width: auto;
+        padding-top: 64px;
+    }
+
+    .content-2-title h3 {
+        margin-left: 64px;
+        font-size: 28px;
+    }
+
+    .content-2-text h4 {
+        margin-left: 64px;
+    }
+
+    .content-2-text ul {
+        width: auto;
+        margin-left: 64px;
+        margin-right: 64px;
+    }
+}
+
+
+
+
+@media (max-width: 546px) {
+
+    header {
+        height: 64px;
+    }
+
+    .flex-container-header {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        height: 64px;
+        padding: 0 8px;
+        gap: 8px;
+    }
+
+    .marchio-header {
+        flex-shrink: 0;
+    }
+
+    .marchio-header svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .marchio-header span {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .page-title {
+        display: block;
+        flex: 1;
+        min-width: 0;
+        text-align: center;
+    }
+
+    .page-title-name {
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+    header nav {
+        margin: 0;
+        flex-shrink: 0;
+    }
+
+    .flex-list {
+        display: flex;
+        gap: 8px;
+        padding: 0;
+        margin: 0;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .flex-list li {
+        flex-shrink: 0;
+    }
+
+
+
+    .hero-container {
+        width: auto;
+        margin: 0 32px;
+    }
+
+    .hero-title {
+        font-size: 32px;
+        line-height: 1.1;
+        padding: 0;
+        margin-top: 64px;
+        margin-bottom: 64px;
+    }
+
+
+    .image-container {
+        width: auto;
+        margin: 64px 32px;
+    }
+
+    .image-container img {
+        width: 100%;
+        height: auto;
+    }
+
+
+
+
+    .content-1-container {
+        width: auto;
+        margin: 0 32px;
+        padding: 64px 0;
+    }
+
+    .content-1-container p {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 32px;
+    }
+
+
+
+    .content-2-title {
+        width: auto;
+        padding: 64px 32px 0;
+    }
+
+    .content-2-title h3 {
+        margin: 0;
+        font-size: 24px;
+        line-height: 1.2;
+    }
+
+    .content-2-text h4 {
+        margin: 32px 32px 16px;
+        font-size: 16px;
+    }
+
+    .content-2-text ul {
+        width: auto;
+        margin: 32px 32px 0;
+        padding-left: 16px;
+    }
+
+    .content-2-text ul li {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 16px;
+    }
+
+
+
+
+    .image-container-flex {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 16px;
+        margin: 64px 32px;
+    }
+
+    .image-container-flex img {
+        width: calc(50% - 8px);
+        height: 128px;
+        object-fit: cover;
+    }
+
+
+
+
+    .content-2-section,
+    .content-3-section,
+    .content-4-section,
+    .content-5-section {
+        padding-bottom: 64px;
+    }
+
+
+    footer {
+        margin-top: 64px;
+        height: auto;
+        min-height: 64px;
+    }
+
+    .footer-flex-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        padding: 32px;
+        text-align: center;
+    }
+
+    .footer-copyright {
+        margin: 0;
+        width: 100%;
+    }
+
+    .footer-links {
+        margin: 0;
+        gap: 16px;
+    }
+
+}
